@@ -59,9 +59,11 @@ module.exports = {
     "no-debugger": process.env.NODE_ENV === "production" ? 2 : 0
   }
 };
+- create main file: src\index.js
 ```
 - add script in package.json
 ```javascript
+  "main": "src/index.js",
   "scripts": {
     "start": "node .",
     "dev": "yarn run lint && nodemon .",
