@@ -38,3 +38,12 @@ ts-server$ ./node_modules/.bin/eslint --init
 ### Prettier: Code formatter
 - Install VSCode extension 'Prettier'
 - Setting: Workspace setting > Extensions >  Prettier > Check "Prettier: Eslint Interation"
+- Add config file: ".prettierrc.js"
+```javascript
+module.exports = {
+  tabWidth: 2,
+  semi: false,
+  singleQuote: true
+};
+```
+- Usage: In Source code editor > Contents menu(Right click) > "Format Document"
