@@ -69,7 +69,7 @@ module.exports = {
     "dev": "yarn run lint && nodemon .",
     "lint": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter src",
     "lint:fix": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter --fix src",
-    "postinstall": "npm run lint:fix"
+    "postinstall": "yarn run lint:fix"
   },
 ```
 ### Prettier: Code formatter
