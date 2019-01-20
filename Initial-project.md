@@ -62,12 +62,13 @@ module.exports = {
 ```
 - add script in package.json
 ```javascript
-"script": {
-    ...
+  "scripts": {
+    "start": "node .",
+    "dev": "yarn run lint && nodemon .",
     "lint": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter src",
     "lint:fix": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter --fix src",
     "postinstall": "npm run lint:fix"
-}
+  },
 ```
 ### Prettier: Code formatter
 - Install VSCode extension 'Prettier'
