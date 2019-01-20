@@ -1,3 +1,10 @@
+# Initial project
+
+## Git clone from git server
+```
+workspace$ git clone [your-git-repository-url\ts-server]
+workspace$ cd ts-server
+```
 ## Init git local repository
 ```
 ts-server$ git init
@@ -8,7 +15,7 @@ ts-server$ git init
 ts-server$ yarn add eslint eslint-plugin-import eslint-config-airbnb-base eslint-friendly-formatter
 ts-server$ ./node_modules/.bin/eslint --init
 ```
-# Answer as follow:
+### Answer as follow:
 ```
  - How would you like to configure ESLint? 
    > Use a popular style guide
@@ -18,4 +25,14 @@ ts-server$ ./node_modules/.bin/eslint --init
    > No
  - What format do you want your config file to be in?
    > Javascript
+```
+### Config ESLint
+- add script in package.json
+```javascript
+"script": {
+    ...
+    "lint": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter src",
+    "lint:fix": "eslint --ext .js -f ./node_modules/eslint-friendly-formatter --fix src",
+    "postinstall": "npm run lint:fix"
+}
 ```
