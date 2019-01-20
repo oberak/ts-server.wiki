@@ -35,3 +35,6 @@ ts-server$ ./node_modules/.bin/eslint --init
     "postinstall": "npm run lint:fix"
 }
 ```
+### Prettier: Code formatter
+- Install VSCode extension 'Prettier'
+- Setting: Workspace setting > Extensions >  Prettier > Check "Prettier: Eslint Interation"
