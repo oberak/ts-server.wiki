@@ -1,4 +1,5 @@
-# Initial project
+# Setup
+- [[Initial project]]
 
 ## Git clone from git server
 ```
