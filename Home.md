@@ -7,6 +7,9 @@ ts-server$ git init
 ```
 ts-server$ yarn add eslint eslint-plugin-import eslint-config-airbnb-base eslint-friendly-formatter
 ts-server$ ./node_modules/.bin/eslint --init
+```
+# Answer as follow:
+```
  - How would you like to configure ESLint? 
    > Use a popular style guide
  - Which style guide do you want to follow? 
