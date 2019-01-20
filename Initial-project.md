@@ -8,10 +8,22 @@ workspace$ cd ts-server
 ```
 ts-server$ git init
 ```
+## Add ".gitignore" file
+```
+coverage
+node_modules/
+npm-debug.log
+npm-debug.log.*
+thumbs.db
+.DS_Store
+!.gitkeep
+package-lock.json
+yarn.lock
+```
 
 ## ESLint
 ```
-ts-server$ yarn add eslint eslint-plugin-import eslint-config-airbnb-base eslint-friendly-formatter
+ts-server$ yarn add -D eslint eslint-plugin-import eslint-config-airbnb-base eslint-friendly-formatter eslint-plugin-html
 ts-server$ ./node_modules/.bin/eslint --init
 ```
 ### Answer as follow:
